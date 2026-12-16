@@ -18,6 +18,20 @@ This project contains two tokens:
 
 - 📘 Full theory notes and a line-by-line code walkthrough (Roman Urdu): [NOTES.md](NOTES.md)
 
+
+<!-- sepolia-deployment:start -->
+
+## Sepolia Testnet Deployment (verified on Etherscan)
+
+Deployed with Foundry (`forge script ... --broadcast --verify`) by `0xE4A1B4F4b145eaaE81AAf90211e35A60c1A1d7D4`. Chain ID 11155111.
+
+| Script | Contract | Address (verified source) | Tx |
+|---|---|---|---|
+| `DeployTokens.s.sol` | ManualToken | [`0xeb935967e92a157ae37afe0758830279eec5c3d7`](https://sepolia.etherscan.io/address/0xeb935967e92a157ae37afe0758830279eec5c3d7#code) | [`0x73e9299f…`](https://sepolia.etherscan.io/tx/0x73e9299fa29ee53616ec659eeb5e77e08b8fd9688fcd948baaac105567367182) |
+| `DeployTokens.s.sol` | SaylaniToken | [`0xcf081a968ea12dad1e284736de41f9357f3790d5`](https://sepolia.etherscan.io/address/0xcf081a968ea12dad1e284736de41f9357f3790d5#code) | [`0x237d09c6…`](https://sepolia.etherscan.io/tx/0x237d09c6bf9676d2b587c7b404396ac258fc376bcf433573ddc62e0f91b46f01) |
+
+<!-- sepolia-deployment:end -->
+
 ---
 
 ## 1. Project structure
